@@ -1,8 +1,9 @@
 ## WHAT DO YOU WISH TO DO BY USING VOLTRAN?
 
-* I wish to use as maven plugin
-* I wish to use as gradle plugin
-* I wish to use by CLI
+* I wish to use voltran as maven plugin
+* I wish to use voltran as gradle plugin
+* I wish to use voltran by CLI
+* I wish to use voltran as aggregator of Microservice
 * When I trigger any phases supported by tools above, It should download J9 Modules from public repositories.
   - It should look at module-info.java file.
   - It should resolve dependencies.
