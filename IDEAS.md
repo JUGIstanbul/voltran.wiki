@@ -16,3 +16,8 @@
   - vrn jdeps, vrn jlink, vrn compile, vrn package, vrn install, vrn deploy
 
 ## WHAT ARE THE PARTS OF VOLTRAN?
+* voltran-core
+* voltran-maven
+* voltran-gradle
+* voltran-cli
+* voltran-aggregator
