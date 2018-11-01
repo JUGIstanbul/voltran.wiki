@@ -6,7 +6,7 @@
 * I wish to use voltran as aggregator of Microservice
 * When I trigger any phases supported by tools above, It should download J9 Modules from public repositories.
   - It should look at module-info.java file.
-  - It should resolve dependencies.
+  - It should resolve dependencies. _(How will it resolve a J9 module into a maven/gradle artifact - with its groupId and artifactId?)_
   - It should download public j9module repositories.
 * It should provides specifications to create j9module repositories. It might be a jsr.
 * It should support commands below:
