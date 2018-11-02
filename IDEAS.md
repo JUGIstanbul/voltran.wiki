@@ -17,12 +17,21 @@
 
 ## WHAT ARE THE PARTS OF VOLTRAN?
 ## voltran-core
+## voltran-repository
+Repository to store j9molues.
+* VRN-0   : Endpoint to upload module
+* VRN-0   : Endpoint to download module
+* VRN-0   : Endpoint to search module
 ## voltran-cli
+* VRN-1   : Validate module-info.java exists on maven validate phase
+* VRN-2   : Put artifact into specified module-path when mvn install executed
+* VRN-3   : Create j9m artifact into target folder when mvn package executed
+* VRN-4   : Copy artifacts not exists in module-path from local mvn repository
 ## voltran-aggregator
 ## voltran-maven
-* VRN-0   : Validate module-info.java exists on maven validate phase
-* VRN-1   : Put artifact into specified module-path when mvn install executed
-* VRN-2   : Create j9m artifact into target folder when mvn package executed
-* VRN-3   : Copy artifacts not exists in module-path from local mvn repository
+* VRN-5   : Validate module-info.java exists on maven validate phase
+* VRN-6   : Put artifact into specified module-path when mvn install executed
+* VRN-7   : Create j9m artifact into target folder when mvn package executed
+* VRN-8   : Copy artifacts not exists in module-path from local mvn repository
 
 ## voltran-gradle
