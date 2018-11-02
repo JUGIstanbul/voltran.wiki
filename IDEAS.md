@@ -20,9 +20,9 @@
 ## voltran-cli
 ## voltran-aggregator
 ## voltran-maven
-VRN-0   : Validate module-info.java exists on maven validate phase
-VRN-1   : Put artifact into specified module-path when mvn install executed
-VRN-2   : Create j9m artifact into target folder when mvn package executed
-VRN-3   : Copy artifacts not exists in module-path from local mvn repository
+* VRN-0   : Validate module-info.java exists on maven validate phase
+* VRN-1   : Put artifact into specified module-path when mvn install executed
+* VRN-2   : Create j9m artifact into target folder when mvn package executed
+* VRN-3   : Copy artifacts not exists in module-path from local mvn repository
 
 ## voltran-gradle
