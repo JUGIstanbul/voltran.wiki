@@ -33,5 +33,6 @@ Repository to store j9molues.
 * VRN-6   : Put artifact into specified module-path when mvn install executed
 * VRN-7   : Create j9m artifact into target folder when mvn package executed
 * VRN-8   : Copy artifacts not exists in module-path from local mvn repository
+* VRN-9   : Display dependency tree
 
 ## voltran-gradle
