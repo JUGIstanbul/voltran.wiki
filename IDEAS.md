@@ -24,9 +24,10 @@ Repository to store j9molues.
 * VRN-0   : Endpoint to search module
 ## voltran-cli
 * VRN-1   : Validate module-info.java exists on maven validate phase
-* VRN-2   : Put artifact into specified module-path when mvn install executed
-* VRN-3   : Create j9m artifact into target folder when mvn package executed
-* VRN-4   : Copy artifacts not exists in module-path from local mvn repository
+* VRN-2   : Put artifact into specified module-path when "voltran install" executed
+* VRN-3   : Create j9m artifact into target folder when "voltran package" executed
+* VRN-4   : Compile source codes into target folder classes when "voltran compile" executed
+* VRN-9   : Display dependency tree when "voltran show-tree" executed
 ## voltran-aggregator
 ## voltran-maven
 * VRN-5   : Validate module-info.java exists on maven validate phase
