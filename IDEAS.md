@@ -32,6 +32,7 @@ Repository to store j9molues.
 ## voltran-aggregator
 ## voltran-maven
 * VRN-0   : Say hello to world by implementing basic maven mojo sample
+* VRN-0.1 : Convert HelloWorldMojo to VoltranMojo with required module-path param
 * VRN-5   : Validate module-info.java exists on maven validate phase
 * VRN-6   : Put artifact into specified module-path when mvn install executed
 * VRN-7   : Create j9m artifact into target folder when mvn package executed
